@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+        <title>Carta</title>
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <h1>Hay algo que quiero decirte...</h1>
+
+        <!-- OVERLAY DE LA CARTA GRANDE -->
+        <div id="cartaOverlay" class="carta-overlay">
+            <div class="carta-gigante">
+                <span class="btn-cerrar" id="btnCerrarCarta">×</span>
+                
+                <!-- GIF DENTRO DE LA CARTA -->
+                <div class="gif-container">
+                    <img src="https://www.reactiongifs.us/wp-content/uploads/2017/09/Shut-Up-Hank-Moody.gif" class="carta-gif">
+                </div>
+                
+                <div class="carta-contenido">
+                    <p>Hola, Liz, he estado pensando en nosotros. Escribí esto durante los meses anteriores. No sabía realmente si podría tener el coraje de mandarlo.</p>
+
+                    <p>La historia de nosotros, ¿cómo carajos resumo todo eso? ¿Ha sido perfecto? Bastante cuestionable, cualquier historia conmigo en el centro de todo no será más que un gran sonriente desastre. Pero en lo que estoy completamente seguro es que nuestro tiempo compartido ha sido un milagro de total y absoluta belleza, las desveladas, las pláticas, el sexting… Una hermosa insanidad reinando en el centro de nuestra relación.</p>
+                    
+                    <p>Por años he despertado, la he cagado, he dicho que lo sentía y volvía a repetir la misma estupidez una y otra y otra vez. Como un lector de ficción, soy un fanático estúpido de los finales felices: "El chico consigue a la chica, ella lo salva de sí mismo y un estúpido desvanecido a negro con los títulos". Como un chico que ama a una chica, me he dado cuenta de que no existe tal cosa, no hay un atardecer. Solo está el ahora y solo estamos nosotros dos. Lo cual puede ser malditamente aterrador algunas veces.</p>
+                    
+                    <p>Pero si cierras los ojos y escuchas el susurro de tu corazón, si simplemente sigues intentando y NUNCA, nunca te das por vencida, no importa cuántas veces lo hagas mal, hasta el principio y el final se desvanecen en algo llamado "vernos de nuevo". Y eso es todo.</p>
+                    
+                    <p>No sabía cómo terminarla, porque no ha terminado y nunca terminará mientras existas tú y exista yo y haya gracia y exista valentía para vernos de nuevo.</p>
+                    
+                    <p class="firma">Siempre tuyo,<br><strong>Alejandro Guerra</strong></p>
+                </div>
+                
+                <!-- CONTROLES DE MÚSICA -->
+                <div class="musica-control">
+                    <button id="btnMusica" class="btn-musica">🎵 Reproducir música</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SOBRE ORIGINAL -->
+        <div class="envelope-wrapper">
+            <div id="envelope" class="close">
+                <div class="front flap"></div>
+                <div class="front pocket"></div>
+                <div class="letter-preview">
+                    <p class="words line1">Hola,</p>
+                    <p class="words line2">Ábreme...</p>
+                    <p class="words line3">Tengo algo</p>
+                    <p class="words line4">importante que decirte</p>
+                </div>
+                <!-- NUEVOS ELEMENTOS (reemplazan corazones) -->
+                <div class="estrellas-fugaces">
+                    <div class="estrella e1"></div>
+                    <div class="estrella e2"></div>
+                    <div class="estrella e3"></div>
+                    <div class="estrella e4"></div>
+                </div>
+                <div class="petalos">
+                    <div class="petalo p1"></div>
+                    <div class="petalo p2"></div>
+                    <div class="petalo p3"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de control -->
+        <div class="reset">
+            <button id="open">📬 Abrir sobre</button>
+            <!-- <button id="reset">📭 Cerrar sobre</button> -->
+        </div>
+
+        <!-- REPRODUCTOR DE AUDIO VISIBLE -->
+<!-- REPRODUCTOR DE AUDIO PERSONALIZADO CON BOTONES DE ADELANTAR/RETROCEDER -->
+<div class="audio-player-custom">
+    <audio id="cancionFondoVisible" loop preload="auto" style="display: none;">
+        <source src="free_bird.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="player-controls">
+        <button id="playPauseBtn" class="play-pause-btn">▶️</button>
+        
+        <!-- NUEVOS BOTONES: Retroceder 10s -->
+        <button id="rewindBtn" class="skip-btn" title="Retroceder 10 segundos">⏪ 10s</button>
+        
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+        
+        <!-- NUEVOS BOTONES: Adelantar 10s -->
+        <button id="forwardBtn" class="skip-btn" title="Adelantar 10 segundos">10s ⏩</button>
+        
+        <span class="time-display">0:00 / 0:00</span>
+        
+        <div class="volume-btn-container">
+            <button id="volumeBtn" class="volume-btn">🔊</button>
+            <div class="volume-slider">
+                <input type="range" min="0" max="1" step="0.1" value="1">
+            </div>
+        </div>
+    </div>
+</div>
+
+        <script src="./script.js"></script>
+    </body>
+</html>
